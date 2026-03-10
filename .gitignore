@@ -1,0 +1,18 @@
+# 忽略VS的临时文件
+.vs/
+*.suo
+*.user
+*.userosscache
+*.dll
+*.exe
+*.pdb
+Debug/
+Release/
+x64/
+x86/
+ipch/
+*.opensdf
+*.log
+*.tlog
+*.obj
+*.ilk
